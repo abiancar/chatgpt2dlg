@@ -18,7 +18,7 @@ import json, re
 from fastcore.utils import *
 from fastllm.chat import mk_msg
 from aidialog.msg_parts import Msg, Text, Thinking, ToolUse, ToolResult
-from aidialog.hist import chat2dlg
+from aihist.hist import chat2dlg
 
 # %% ../nbs/00_core.ipynb #fc48158d
 def convo_nodes(convo):
