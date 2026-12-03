@@ -15,7 +15,7 @@ classifiers = [
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3 :: Only",
 ]
-dependencies = ['fastcore>=1.7', 'python-fastllm>=0.0.38', 'aidialog>=0.0.11']
+dependencies = ['fastcore>=1.7', 'python-fastllm>=0.0.38', 'aidialog>=0.0.45', 'aihist']
 
 [project.optional-dependencies]
 dev = ['fastcdp']
